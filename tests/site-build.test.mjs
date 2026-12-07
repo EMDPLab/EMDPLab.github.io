@@ -96,7 +96,7 @@ test('latest news teaser links to the first timeline entry and its photo', async
   assert.ok(latest[2].includes(`src="${photo[1]}"`), 'Teaser photo belongs to the latest entry');
   assert.match(news, /id="open-lab-2026-08-28"/);
   assert.match(news, /datetime="2026-08-28"/);
-  assert.ok(news.indexOf('id="open-lab-2026-08-28"') < news.indexOf('DGIST AI Build Week'));
+  assert.ok(news.indexOf('id="open-lab-2026-08-28"') < news.indexOf('id="ai-build-week-2026"'));
 });
 
 test('renderSite publishes canonical content without waiting for client-side fetches', async () => {
