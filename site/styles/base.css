@@ -1,3 +1,12 @@
+@font-face {
+  font-family: 'Archivo';
+  src: url('../fonts/archivo-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --ink: #182e37;
   --ink-soft: #28444c;
@@ -13,7 +22,7 @@
   --success: #176b45;
   --error: #a52e2e;
   --container: min(1240px, calc(100vw - 48px));
-  --font-sans: 'Manrope', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif;
+  --font-sans: 'Archivo', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Helvetica Neue', Arial, sans-serif;
   --font-serif: Georgia, 'AppleMyungjo', 'Noto Serif KR', serif;
 }
 
@@ -65,15 +74,20 @@ strong { font-weight: 800; }
 }
 
 .site-header {
+  --ink: #f6f3e9;
+  --paper: #171918;
+  --muted-dark: #bdc1b8;
+  --signal-dark: #d5dcce;
+  --line-dark: #555a53;
   position: sticky;
   top: 0;
   z-index: 100;
   color: var(--ink);
-  background: #eaedec;
-  border-bottom: 1px solid #c4cbc8;
+  background: var(--paper);
+  border-bottom: 1px solid #454943;
 }
 .nav-wrap {
-  min-height: 76px;
+  min-height: 62px;
   display: grid;
   grid-template-columns: auto 1fr;
   align-items: center;
@@ -87,7 +101,7 @@ strong { font-weight: 800; }
   text-decoration: none;
 }
 .brand:hover { color: inherit; }
-.brand-logo { width: 48px; height: 48px; object-fit: contain; }
+.brand-logo { width: 39px; height: 39px; object-fit: contain; }
 .brand-wordmark { display: block; font-weight: 800; letter-spacing: 0.04em; }
 .brand-meta { display: block; margin-top: 0.1rem; color: var(--muted-dark); font-size: 0.65rem; letter-spacing: 0.04em; }
 .site-nav { justify-self: end; display: flex; align-items: center; gap: 0.15rem; }
@@ -102,7 +116,7 @@ strong { font-weight: 800; }
 }
 .nav-link:hover, .nav-link[aria-current="page"] { color: var(--signal-dark); border-bottom-color: currentColor; }
 .nav-link-cta { margin-left: .55rem; padding-inline: 1rem; color: var(--ink); background: transparent; border: 1px solid #627773; }
-.nav-link-cta:hover, .nav-link-cta.active { color: white; background: var(--ink); border-color: var(--ink); }
+.nav-link-cta:hover, .nav-link-cta.active { color: #171918; background: var(--ink); border-color: var(--ink); }
 .menu-toggle {
   display: none;
   justify-self: end;
@@ -248,7 +262,7 @@ html:lang(ko) .hero-title { letter-spacing: -0.025em; }
 
 @media (max-width: 640px) {
   :root { --container: calc(100% - 36px); }
-  .nav-wrap { min-height: 66px; }
+  .nav-wrap { min-height: 58px; }
   .brand-logo { width: 40px; height: 40px; }
   .brand-meta { display: none; }
   .hero-content {  min-height: auto; padding: 2rem 1.25rem; }
@@ -278,4 +292,18 @@ html:lang(ko) .hero-title { letter-spacing: -0.025em; }
 .page-introduction p + p { margin-top: .65rem; }
 @media (max-width: 760px) {
   .page-introduction { grid-template-columns: 1fr; }
+}
+
+.nav-window, .nav-type { display: inline-block; vertical-align: top; }
+.nav-window { overflow: clip; line-height: 1.5; }
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .nav-type { text-shadow: 0 1.5em currentColor; transition: transform 210ms cubic-bezier(.22,.7,.25,1); }
+  .nav-link:is(:hover,:focus-visible) .nav-type { transform: translateY(-1.5em); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-introduction .hero-title, .study-hero .hero-title { animation: page-title-in 520ms cubic-bezier(.2,.72,.2,1) both; }
+}
+@keyframes page-title-in {
+  from { clip-path: inset(0 0 100% 0); transform: translateY(.2em); }
+  to { clip-path: inset(-.12em -.05em -.14em -.05em); transform: none; }
 }

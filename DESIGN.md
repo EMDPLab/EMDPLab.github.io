@@ -1,6 +1,6 @@
 # EMDP Lab design system
 
-The homepage opens with an interactive rendering of liquid-metal coalescence on a pale studio background. A dark research index pairs each topic with a related image. Conference photographs link to their news entry.
+The homepage opens with three linked images from the lab: a published journal cover, the transistor measurement bench, and the most recent conference report. On wide screens an image expands on hover or keyboard focus. On small screens each destination has a stationary tap target. Research topic disclosures connect to the relevant paper, instrument, or study guide.
 
 ## Source of truth
 
@@ -14,7 +14,7 @@ Edit source styles and run `npm run build`; never edit the generated stylesheet.
 
 ## Foundations
 
-- Use Manrope for page titles, body text, and navigation. Use Georgia for research and publication titles. Korean text uses the system Korean fonts.
+- Use the self-hosted Archivo variable font for page titles, body text, and navigation. The lab wordmark enters once in a short baseline reveal. Navigation labels roll only on pointer hover or keyboard focus. Reduced-motion preferences keep the type stationary. Use Georgia for research and publication titles. Korean text uses the system Korean fonts.
 - The main colors are off-white (`#faf9f5`), navy (`#182e37`), and dark teal (`#17655e`). Keep form errors and confirmation states distinct.
 - On wide screens, pair an introduction with a photograph or a short explanation. Stack them on narrow screens. Preserve group photographs in their original proportions.
 - Use rules and whitespace to divide sections. Research links, paper titles, and captions identify their subjects directly.

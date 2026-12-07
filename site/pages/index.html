@@ -1,88 +1,84 @@
 <main id="main-content" class="ref-home" tabindex="-1">
-    <section class="material-hero" aria-labelledby="lab-name">
-      <div class="hero-layout container">
-        <div class="lab-intro">
-          <p class="lab-affiliation">DGIST <span aria-hidden="true">/</span> Daegu, Korea</p>
-          <h1 id="lab-name"><span>Energy Materials</span><span>Design <i>&amp;</i></span><span>Processing Lab</span></h1>
-          <p class="lab-description">We study how liquid metals meet polymers, how ions switch a transistor, and how heat moves through soft materials.</p>
-          <a class="explore-link" href="#research-areas">Explore our research <span aria-hidden="true">↓</span></a>
-        </div>
-        <figure class="material-study">
-          <div class="material-stage">
-            <img src="assets/images/liquid-metal-bridge.webp" alt="Concept rendering of two silver liquid-metal droplets joined by a narrow neck" width="1200" height="960" fetchpriority="high">
-            <video muted playsinline loop preload="none" aria-hidden="true" width="880" height="704">
-              <source src="assets/media/liquid-metal-bridge.mp4" type="video/mp4">
-              <source src="assets/media/liquid-metal-bridge.webm" type="video/webm">
-            </video>
+    <section class="lab-front" aria-labelledby="lab-name">
+      <div class="front-inner">
+        <div class="lab-masthead">
+          <h1 id="lab-name" aria-label="EMDP Lab">
+            <span class="wordmark-letters" aria-hidden="true">
+              <span class="type-mask"><span>E</span></span><span class="type-mask"><span>M</span></span><span class="type-mask"><span>D</span></span><span class="type-mask"><span>P</span></span>
+            </span>
+            <span class="type-mask lab-word" aria-hidden="true"><span>Lab</span></span>
+          </h1>
+          <div class="masthead-affiliation">
+            <p><span class="affiliation-line"><span>Energy Materials Design</span></span> <span class="affiliation-line"><span>&amp; Processing Lab</span></span></p>
+            <p>DGIST <span aria-hidden="true">/</span> Daegu, Korea</p>
           </div>
-          <figcaption class="stage-caption">
-            <span>Liquid-metal coalescence <small>Concept rendering</small></span>
-            <div class="motion-controls" hidden>
-              <label>Separation <input type="range" min="0" max="100" value="0" step="1" aria-label="Droplet separation"></label>
-              <button type="button" class="motion-toggle" title="Play motion"><span>Play motion</span></button>
-            </div>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="research-areas" class="home-research" aria-labelledby="themes-heading">
-      <div class="research-layout container">
-        <div class="research-heading">
-          <h2 id="themes-heading">Research areas</h2>
-          <figure class="topic-preview">
-            <img src="assets/images/research-liquid-metal-extrusion.jpg" alt="A fine nozzle depositing liquid metal" width="360" height="284" loading="lazy" decoding="async">
-            <figcaption>Liquid-metal extrusion</figcaption>
-          </figure>
         </div>
-        <ul class="research-index">
-          <li><a href="research.html#liquid-metal-interfaces" data-preview="assets/images/research-liquid-metal-extrusion.jpg" data-caption="Liquid-metal extrusion" data-alt="A fine nozzle depositing liquid metal">Liquid Metal–Polymer Interface Engineering</a><p>We tune alloy composition, surface oxides, and polymer chemistry to control how a liquid metal wets, adheres, and conducts.</p></li>
-          <li><a href="research.html#ion-based-transistors" data-preview="assets/images/facility-transistor-suite.jpg" data-caption="Transistor characterization at DGIST" data-alt="Keithley instruments on the lab’s transistor measurement bench">Ion-Based Transistors</a><p>We measure how ions at the electrolyte–channel interface change switching speed and hysteresis.</p></li>
-          <li><a href="research.html#thermal-interfaces" data-preview="assets/images/research-liquid-metal-tim-concept.webp" data-caption="Stretchable thermal interface · concept illustration" data-alt="Illustration of a compliant liquid-metal layer between a heat source and a heat spreader">Stretchable Liquid-Metal Thermal Interfaces</a><p>We measure how stretching changes heat flow through a composite and across its contacts.</p></li>
-        </ul>
+        <nav class="lab-gallery" aria-label="Explore the lab through photographs and cover art">
+          <a data-entry="research" href="research.html#liquid-metal-interfaces">
+            <img src="assets/images/output-adma-2025-cover.webp" alt="Cover detail of the liquid metal–vitrimer composite" width="1653" height="2173" fetchpriority="high" decoding="async">
+            <span class="plate-credit"><cite>Advanced Materials</cite> cover · 2025</span>
+            <span class="plate-caption"><small>Research</small><strong>Liquid metal<br>&amp; polymers</strong></span>
+          </a>
+          <a data-entry="facility" href="research-facility.html#transistor-bench">
+            <img src="assets/images/facility-transistor-suite.jpg" alt="Keithley instruments at the lab’s transistor measurement bench" width="1600" height="1066" decoding="async">
+            <span class="plate-caption"><small>Facilities</small><strong>At the<br>test bench</strong></span>
+          </a>
+          <a class="ref-home-news" href="news.html#iupac-psk50-2026" data-entry="news">
+            <img src="assets/images/news-iupac-psk50-2026-group.webp" alt="EMDP Lab members at the IUPAC-PSK50 conference" width="1199" height="1600" decoding="async">
+            <span class="plate-caption"><small>Lab news <span>· Oct 2026</span></small><strong>IUPAC-PSK50,<br>Busan</strong></span>
+          </a>
+        </nav>
+        <nav class="front-routes" aria-label="More ways to explore">
+          <a href="projects.html#liquid-metal-vitrimer">Read the cover paper</a>
+          <a href="study/handbook.html#property-explorer">Compare liquid metals</a>
+          <a href="team.html#group-picture">Meet the group</a>
+        </nav>
       </div>
     </section>
 
-    <section class="home-news container" aria-labelledby="latest-heading">
-      <div class="news-intro">
-        <p class="section-label">Lab news</p>
-        <h2 id="latest-heading">IUPAC-PSK50,<br>Busan</h2>
-        <p>Our group at BEXCO for the 50th anniversary of the Polymer Society of Korea.</p>
-        <time datetime="2026-09-28">28 September – 1 October 2026</time>
-        <a class="ref-link" href="news.html">News archive</a>
-      </div>
-      <a class="ref-home-news" href="news.html#iupac-psk50-2026">
-        <img src="assets/images/news-iupac-psk50-2026-group.webp" alt="EMDP Lab members at the IUPAC-PSK50 conference in Busan" width="1199" height="1600" loading="lazy" decoding="async">
-        <img src="assets/images/news-iupac-psk50-2026-photo-booth.webp" alt="Photo booth prints from the conference" width="1173" height="1600" loading="lazy" decoding="async">
-        <span>Conference photographs <span aria-hidden="true"></span></span>
-      </a>
-    </section>
-
-    <section class="home-paper" aria-labelledby="paper-heading">
-      <div class="paper-layout container">
-        <img src="assets/images/output-adma-2025-cover.webp" alt="Advanced Materials cover featuring the liquid metal–vitrimer composite" width="1653" height="2173" loading="lazy" decoding="async">
-        <div>
-          <p class="section-label">Selected paper <span aria-hidden="true">/</span> <cite>Advanced Materials</cite>, 2025</p>
-          <h2 id="paper-heading"><a href="https://doi.org/10.1002/adma.202501341">Liquid Metal–Vitrimer Conductive Composite for Recyclable and Resilient Electronics</a></h2>
-          <p>Dong Hae Ho, Meng Jiang, Ravi Tutika, Joshua C. Worch, and Michael D. Bartlett</p>
-          <a class="ref-link" href="projects.html">Publication archive</a>
+    <div class="lab-directory front-inner">
+      <section class="research-paths" aria-labelledby="topics-heading">
+        <h2 id="topics-heading">Research topics</h2>
+        <details name="research-topic" open>
+          <summary>Liquid metal–polymer interfaces</summary>
+          <div class="topic-notes">
+            <p>Changing the alloy, its surface oxide, or the surrounding polymer changes how a droplet wets and adheres. We use these interfaces to build reprocessable conductors.</p>
+            <a href="research.html#liquid-metal-interfaces">Interface engineering</a>
+            <a href="study/composites.html">Composite materials guide</a>
+          </div>
+        </details>
+        <details name="research-topic">
+          <summary>Ion-based transistors</summary>
+          <div class="topic-notes">
+            <p>Ions moving at the electrolyte–channel interface change the current through a transistor. We measure how fast the channel switches and how it responds to earlier gate voltages.</p>
+            <a href="research.html#ion-based-transistors">Transistor research</a>
+            <a href="research-facility.html#transistor-bench">Measurement setup</a>
+          </div>
+        </details>
+        <details name="research-topic">
+          <summary>Stretchable thermal interfaces</summary>
+          <div class="topic-notes">
+            <p>When a soft device bends, its contacts can pull apart. We study how metal pathways in a polymer carry heat as those contacts move.</p>
+            <a href="research.html#thermal-interfaces">Thermal interface research</a>
+            <a href="research-facility.html#instrument-list">Laboratory instruments</a>
+          </div>
+        </details>
+      </section>
+      <section class="visit-lab" aria-labelledby="visit-heading">
+        <h2 id="visit-heading">Join the lab</h2>
+        <p>For internships and graduate study at DGIST, send a short introduction and your CV.</p>
+        <a class="application-entry" href="apply.html#apply-now">Student applications</a>
+        <div class="lab-enquiries">
+          <a href="mailto:hodh123@dgist.ac.kr">hodh123@dgist.ac.kr</a>
+          <details class="reply-details">
+            <summary>Request a reply</summary>
+            <form class="interest-form home-interest">
+              <label for="interestEmailHome">Your email address</label>
+              <input id="interestEmailHome" type="email" required placeholder="you@example.com">
+              <button type="submit">Send request</button>
+            </form>
+          </details>
         </div>
-      </div>
-    </section>
-
-    <section class="home-contact container" aria-labelledby="contact-heading">
-      <div>
-        <h2 id="contact-heading">Contact</h2>
-        <a class="contact-email" href="mailto:hodh123@dgist.ac.kr">hodh123@dgist.ac.kr</a>
-        <p>Department of Energy Science and Engineering<br>DGIST, 333 Techno jungang-daero, Daegu, Republic of Korea</p>
-      </div>
-      <div>
-        <p>For internships and graduate study, send your CV and a short introduction through the <a href="apply.html#apply-now">application form</a>.</p>
-        <form class="interest-form home-interest">
-          <label for="interestEmailHome">Request a reply by email</label>
-          <input id="interestEmailHome" type="email" required placeholder="you@example.com">
-          <button type="submit">Send request</button>
-        </form>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
