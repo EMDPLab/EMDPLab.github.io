@@ -1,6 +1,6 @@
 # EMDP Lab design system
 
-The site pairs documentary lab photographs and publication figures with a warm off-white canvas, navy text, and teal links. The homepage photograph and its caption link to the corresponding news entry.
+The homepage opens with an interactive rendering of liquid-metal coalescence on a pale studio background. A dark research index pairs each topic with a related image. Conference photographs link to their news entry.
 
 ## Source of truth
 
@@ -14,7 +14,7 @@ Edit source styles and run `npm run build`; never edit the generated stylesheet.
 
 ## Foundations
 
-- Use Georgia for editorial headings and Manrope for body text and navigation. Korean text uses the system Korean fonts.
+- Use Manrope for page titles, body text, and navigation. Use Georgia for research and publication titles. Korean text uses the system Korean fonts.
 - The main colors are off-white (`#faf9f5`), navy (`#182e37`), and dark teal (`#17655e`). Keep form errors and confirmation states distinct.
 - On wide screens, pair an introduction with a photograph or a short explanation. Stack them on narrow screens. Preserve group photographs in their original proportions.
 - Use rules and whitespace to divide sections. Research links, paper titles, and captions identify their subjects directly.

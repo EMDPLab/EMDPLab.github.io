@@ -24,6 +24,7 @@ export const pageDefinitions = [
   {
     route: 'index.html',
     page: 'home',
+    scripts: ['assets/js/material-study.js'],
     title: 'EMDP Lab | Energy Materials Design and Processing',
     description: 'EMDP Lab at DGIST develops energy materials, interfaces, and processing routes for durable devices.'
   },
