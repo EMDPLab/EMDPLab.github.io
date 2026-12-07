@@ -97,8 +97,8 @@ export function renderPublications(records) {
 
   return [...groups].map(([year, items], index) => `<details class="pub-year-group"${index === 0 ? ' open' : ''}>
   <summary class="pub-year-summary">
-    <div class="pub-year-summary-main"><span class="pub-year-title">${escapeHtml(year)}</span><span class="pub-year-note">Expand archive</span></div>
-    <div class="pub-year-summary-side"><span class="pub-year-count">${items.length} <span>records</span></span><span class="pub-year-caret" aria-hidden="true"></span></div>
+    <div class="pub-year-summary-main"><span class="pub-year-title">${escapeHtml(year)}</span></div>
+    <div class="pub-year-summary-side"><span class="pub-year-count"><span data-year-count>${items.length}</span> <span>records</span></span><span class="pub-year-caret" aria-hidden="true"></span></div>
   </summary>
   <div class="pub-year-items" role="list">
     ${items.map(publicationItem).join('\n    ')}
@@ -114,7 +114,7 @@ function memberCard(member) {
   ${photo}
   <div class="team-content">
     <p class="kicker">${escapeHtml(member.role)}</p>
-    <h3>${escapeHtml(member.name)}</h3>
+    <div class="member-name"><h4>${escapeHtml(member.name)}</h4>${member.responsibility ? `<span class="member-duty">${escapeHtml(member.responsibility)}</span>` : ''}</div>
     ${member.description ? `<p>${escapeHtml(member.description)}</p>` : ''}
   </div>
 </article>`;

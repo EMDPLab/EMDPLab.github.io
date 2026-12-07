@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#171918">
   <title>EMDP Lab | Liquid Metal Devices</title>
   <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=e4f4fbd5b377">
+  <link rel="stylesheet" href="../assets/css/style.css?v=86ff653dd687">
   <link rel="icon" href="../assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
   <script src="../assets/js/scripts.js" defer></script>
 </head>
@@ -40,27 +40,16 @@
 
   <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="hero page-hero study-hero">
-        <div class="hero-content">
-          <p class="kicker">Droplets to Devices</p>
-          <h1 class="hero-title">Applications and Processing</h1>
-          <p class="hero-subtitle">The droplet review makes one idea especially clear: liquid metal becomes most interesting when a material property is translated into a device behavior that conventional materials struggle to achieve.</p>
-          <p class="hero-subtitle">This page follows that translation path from droplet fabrication methods to sensors, switches, self-healing electronics, and electromagnetic shielding systems.</p>
+      <section class="interior-intro">
+        <div class="interior-copy">
+          <h1 class="interior-title"><span class="interior-mask"><span>Applications</span></span> <span class="interior-mask"><span class="interior-line-next">and processing</span></span></h1>
+          <p>How processing routes translate liquid-metal properties into device behavior.</p>
         </div>
-        <aside class="hero-panel study-hero-panel">
-          <p class="panel-label">Main lesson</p>
-          <div class="study-ascii-card" role="img" aria-label="ASCII diagram showing the path from droplet generation to device validation">
-            <pre class="study-ascii-diagram">[ <span>Droplet</span> ] -> [ <span>Interface</span> ] -> [ <span>Activation</span> ] -> [ <span>Device Output</span> ]
- <span>generation</span>     <span>control</span>          / <span>network</span>         <span>validation</span>
-                                   <span>formation</span>
-
- <span>sensors</span>
- <span>circuits</span>
- <span>self-healing electronics</span>
- <span>EMI shielding</span></pre>
-          </div>
-          <p class="page-intro">A droplet is not the final goal. It is an engineered intermediate state that gives access to new device architectures.</p>
-        </aside>
+        <nav class="interior-jumps" aria-label="On this page">
+          <a href="#study-chapters">Read the chapters<span aria-hidden="true">↓</span></a>
+          <a href="handbook.html#property-explorer">Compare alloy properties<span aria-hidden="true">↗</span></a>
+          <a href="../research.html">Lab research<span aria-hidden="true">↗</span></a>
+        </nav>
       </section>
 
       <section class="study-subnav-shell">
@@ -68,7 +57,7 @@
           <a class="study-subnav-link" href="index.html">Overview</a>
           <a class="study-subnav-link" href="handbook.html">Handbook</a>
           <a class="study-subnav-link" href="composites.html">Composites</a>
-          <a class="study-subnav-link is-active" href="devices.html">Devices</a>
+          <a class="study-subnav-link is-active" aria-current="page" href="devices.html">Devices</a>
         </nav>
       </section>
 
@@ -77,14 +66,27 @@
           <p class="kicker">Long-form applications review</p>
           <h2 class="section-title">How droplets and composites become devices that do useful work</h2>
         </div>
-        <article class="study-reading-body">
-          <section class="study-essay-section">
+        <div class="study-chapter-layout" id="study-chapters">
+          <nav class="study-chapters" aria-label="Chapters">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#chapter-1">From properties to devices</a></li>
+              <li><a href="#chapter-2">Processing routes</a></li>
+              <li><a href="#chapter-3">Sensors, circuits, and switches</a></li>
+              <li><a href="#chapter-4">Regenerative electronics</a></li>
+              <li><a href="#chapter-5">EMI shielding</a></li>
+              <li><a href="#chapter-6">Reading the literature</a></li>
+              <li><a href="#chapter-7">Research outlook</a></li>
+            </ol>
+          </nav>
+          <article class="study-reading-body">
+          <section class="study-essay-section" id="chapter-1">
             <h3>1. The important shift from material property to device behavior</h3>
             <p>One of the most valuable lessons from the droplet literature is that a liquid-metal device is never defined only by the alloy it uses. A device emerges when a property is turned into a repeatable behavior. Conductivity becomes a working interconnect only after path formation is controlled. Fluidity becomes self-healing only when a system architecture allows broken paths to reconnect. Surface tension becomes useful only when the resulting droplet geometry can be patterned or activated on demand. The device perspective therefore begins one step after materials selection.</p>
             <p>This is why the phrase “from droplets to devices” is so useful. It reminds students that droplets are not the final result. They are an engineered intermediate state. Once the metal is in droplet form, it can be positioned, dispersed, coated, gated, merged, activated, or embedded. Each of those operations opens a different device class.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-2">
             <h3>2. Processing route matters because it defines what can be controlled later</h3>
             <p>Device behavior is already constrained at the fabrication stage. Drop-on-demand and molding methods are useful when placement and geometry must be tightly controlled. Microfluidic approaches matter when researchers need continuous droplet production with narrower size distribution. Sonication and shearing are especially important for composite and ink preparation because they create large populations of microdroplets or nanodroplets with interface-rich behavior. Embossing and other local activation methods become critical when the goal is to start from a dispersed insulating state and then selectively create conductive paths only where needed.</p>
             <p>Students should interpret these methods not as a menu of equivalent options but as different commitments. A fabrication route determines droplet size, throughput, spatial order, oxide exposure, and how easily the system can later be activated into a working device. In that sense, processing is part of device design from the beginning.</p>
@@ -101,36 +103,37 @@
             </figure>
           </div>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-3">
             <h3>3. Sensors, circuits, and switches all depend on how the liquid-metal phase is reorganized</h3>
             <p>The literature on sensors shows that liquid metal is valuable when mechanical deformation can be translated into an electrical change without sacrificing softness. Pressure, strain, tactile, and gas sensors do not all use the same mechanism, but they often depend on a change in capacitance, resistance, percolation, or interfacial contact. The droplet or network structure is therefore central. The liquid-metal phase must be arranged so that deformation produces a readable signal rather than random electrical noise.</p>
             <p>The same logic applies to circuits and switches. A soft conductor is not enough. The field has developed ways to move droplets, merge droplets, or activate percolated paths so that a device can turn on, turn off, reroute, or respond to heat. Some systems behave like electrical switches, while others function as thermal switches or reconfigurable conductors. What unifies them is that the device response comes from a controlled transition in the organization of the liquid-metal phase.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-4">
             <h3>4. Regenerative electronics show what device-level maturity looks like</h3>
             <p>The self-healing and recyclable composite work is valuable because it pushes the conversation beyond one-time demonstration of conductivity. It asks whether a soft electronic system can survive damage, recover useful behavior, be rewired, and even be recycled into a new device. That is a much stronger standard. It means the liquid-metal phase must not only conduct; it must participate in a lifecycle strategy.</p>
             <p>For students, this is an important shift in perspective. A device paper is strongest when it does not stop at “the material stretches.” It becomes much more convincing when it asks what happens after repeated use, after tearing, after reconfiguration, or after the end of the original design purpose. Liquid metal is especially promising in this area because its mobility allows conductive pathways to be reorganized instead of only broken.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-5">
             <h3>5. EMI shielding shows where the field is heading next</h3>
             <p>Electromagnetic shielding broadens the meaning of liquid-metal devices. Here the target is not only soft conduction or sensing, but controlled interaction with electromagnetic waves. This requires another level of design because shielding performance depends on reflection, absorption, interfacial polarization, conductive-network formation, and sometimes magnetic loss. As a result, the newest work increasingly uses architectured composites rather than simple liquid-metal traces.</p>
             <p>This matters because it shows the field maturing toward multifunctional systems. A future liquid-metal platform may need to conduct, deform, survive damage, spread heat, and shield electromagnetic noise at the same time. That is a harder design problem, but it is also exactly why liquid-metal research remains active and strategically useful.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-6">
             <h3>6. The practical reading strategy for students</h3>
             <p>When reading device papers, students should always ask what structural change inside the material produces the claimed function. Is the key event droplet deformation, droplet coalescence, field-driven motion, selective percolation, or interfacial reaction? What form of activation is required? What failure mode would end the function first? And most importantly, is the reported behavior tied to realistic loading, repeated use, and system integration?</p>
             <p>Once these questions become routine, device papers stop looking like unrelated demonstrations. They become different answers to the same engineering challenge: how to organize a liquid conductive phase so that function remains controllable under soft, damaged, or dynamically changing conditions.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-7">
             <h3>7. Outlook for device-oriented liquid-metal research</h3>
             <p>The outlook suggested by the current papers is broader than the earliest generation of soft-conductor studies. The field is moving toward devices that are multifunctional, repair-aware, and system-ready. Reliability under repeated loading, compatibility with complex substrates, and the ability to reconfigure or recycle a device after damage are becoming central criteria. Shielding research extends that trend even further by pushing liquid-metal systems into roles that require structured electromagnetic control in addition to softness and conduction.</p>
             <p>For students, this means future device work will probably reward integration more than isolated novelty. The strongest contributions are likely to come from systems that connect process control, interfacial design, functional response, and realistic validation rather than optimizing only one metric in isolation.</p>
           </section>
         </article>
+        </div>
       </section>
 
       <section class="section card study-reading-card">

@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#171918">
   <title>EMDP Lab | Liquid Metal Composites</title>
   <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=e4f4fbd5b377">
+  <link rel="stylesheet" href="../assets/css/style.css?v=86ff653dd687">
   <link rel="icon" href="../assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
   <script src="../assets/js/scripts.js" defer></script>
 </head>
@@ -40,37 +40,23 @@
 
   <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="hero page-hero study-hero">
-        <div class="hero-content">
-          <p class="kicker">Composite Session</p>
-          <h1 class="hero-title">Liquid Metal Composites</h1>
-          <p class="hero-subtitle">This page separates composites from the rest of the field because many of the most useful liquid-metal systems are no longer pure liquids. They are structured hybrids designed for stability, processability, or multifunctionality.</p>
-          <p class="hero-subtitle">The composite logic here is reconstructed mainly from the Matter review, the Trends in Chemistry review, the self-healing soft-electronics paper, and the recent EMI shielding review.</p>
+      <section class="interior-intro">
+        <div class="interior-copy">
+          <h1 class="interior-title"><span class="interior-mask"><span>Liquid metal</span></span> <span class="interior-mask"><span class="interior-line-next">composites</span></span></h1>
+          <p>How the surrounding polymer, particle, or shell changes what a liquid-metal droplet can do.</p>
         </div>
-        <aside class="hero-panel study-hero-panel">
-          <p class="panel-label">Key question</p>
-          <div class="study-ascii-card" role="img" aria-label="ASCII diagram showing liquid metal connected to core-shell, polymer composite, and particle hybrid routes">
-            <pre class="study-ascii-diagram">        [ <span>Core-shell</span> ]
-              /
-             /
-[ <span>Polymer</span> ]-+--[ <span>Liquid Metal</span> ]--[ <span>Particle hybrid</span> ]
-             \
-              \
-          [ <span>Device function</span> ]
-
- <span>core-shell</span>      : <span>interface control</span>
- <span>polymer host</span>    : <span>softness, stretchability</span>
- <span>particle hybrid</span> : <span>EMI, magnetic, catalytic routes</span></pre>
-          </div>
-          <p class="page-intro">What do we gain by combining liquid metal with another phase that pure liquid metal cannot provide by itself?</p>
-        </aside>
+        <nav class="interior-jumps" aria-label="On this page">
+          <a href="#study-chapters">Read the chapters<span aria-hidden="true">↓</span></a>
+          <a href="handbook.html#property-explorer">Compare alloy properties<span aria-hidden="true">↗</span></a>
+          <a href="../research.html">Lab research<span aria-hidden="true">↗</span></a>
+        </nav>
       </section>
 
       <section class="study-subnav-shell">
         <nav class="study-subnav" aria-label="Study pages">
           <a class="study-subnav-link" href="index.html">Overview</a>
           <a class="study-subnav-link" href="handbook.html">Handbook</a>
-          <a class="study-subnav-link is-active" href="composites.html">Composites</a>
+          <a class="study-subnav-link is-active" aria-current="page" href="composites.html">Composites</a>
           <a class="study-subnav-link" href="devices.html">Devices</a>
         </nav>
       </section>
@@ -80,20 +66,32 @@
           <p class="kicker">Long-form composites review</p>
           <h2 class="section-title">Why composite design is the real operating language of liquid-metal engineering</h2>
         </div>
-        <article class="study-reading-body">
-          <section class="study-essay-section">
+        <div class="study-chapter-layout" id="study-chapters">
+          <nav class="study-chapters" aria-label="Chapters">
+            <p>On this page</p>
+            <ol>
+              <li><a href="#chapter-1">Why composites</a></li>
+              <li><a href="#chapter-2">Core–shell systems</a></li>
+              <li><a href="#chapter-3">Polymer composites</a></li>
+              <li><a href="#chapter-4">Particle and hybrid composites</a></li>
+              <li><a href="#chapter-5">Design questions</a></li>
+              <li><a href="#chapter-6">Research outlook</a></li>
+            </ol>
+          </nav>
+          <article class="study-reading-body">
+          <section class="study-essay-section" id="chapter-1">
             <h3>1. Why the composite question appears so quickly</h3>
             <p>Liquid metal becomes exciting very quickly in the literature because it can conduct, deform, flow, and sometimes recover from damage in ways that rigid conductors cannot. However, exactly those strengths make it difficult to stabilize in practical form. A liquid that moves easily can also spread where it should not spread. A conductive phase that is highly mobile can also disconnect or coalesce in uncontrolled ways. A soft conductor that looks ideal in a single demonstration may still be hard to package, pattern, or recycle. Composite design enters the field because it turns these raw strengths into a controlled system.</p>
             <p>The major composite reviews make this point from slightly different angles, but they converge on the same engineering logic. Liquid metal is best understood not as a standalone answer but as a phase whose function depends on what surrounds it. Shells control the interface. Polymers create structure, elasticity, and confinement. Solid particles introduce conductivity enhancement, magnetic behavior, catalytic sites, or shielding mechanisms. Once students see composites in this way, the field stops looking like a random collection of exotic materials and starts looking like a disciplined exercise in architecture.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-2">
             <h3>2. Core-shell systems: when the interface is the main design site</h3>
             <p>Core-shell liquid-metal systems are especially important because they teach students that the droplet surface is not a passive boundary. It can be engineered into an active layer that stabilizes the droplet, prevents sticking, supports particle adsorption, modifies wetting, or participates in a chemical reaction. This is why the interface repeatedly appears in discussions of catalysis, droplet motion, surface functionalization, and patterning. The shell is often thin, but the effect can be decisive.</p>
             <p>What makes this route valuable is that it does not require the researcher to eliminate the liquid character of the core. Instead, the shell allows the liquid phase to be preserved while selected weaknesses are reduced. In some cases, the shell helps isolate the liquid metal from the environment. In other cases, it acts as a bridge to another material system. The broader lesson is that composite design can be subtle. A composite is not always a bulk mixture. Sometimes the most important composite feature is an interface only a short distance thick.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-3">
             <h3>3. Polymer-based composites: where most soft-device thinking becomes practical</h3>
             <p>Liquid metal-polymer composites are central because polymers provide what a fluid alone cannot: persistent shape, elastic recovery, damage tolerance, and a processable host. The polymer does not merely contain the liquid metal. It determines the mechanical identity of the device. Meanwhile, the liquid-metal phase provides transport and a way to preserve function during deformation. This is why liquid metal-polymer systems repeatedly appear in soft circuits, strain-tolerant conductors, thermal interface materials, and self-healing concepts.</p>
             <p>At the same time, this route brings one of the field’s core difficulties into view. Liquid metal does not automatically disperse uniformly or remain stable in a polymer matrix. Droplet size, oxide chemistry, mixing energy, surface modification, and curing conditions all matter. The literature shows again and again that “liquid metal added to polymer” is not yet a finished material design. The actual challenge is to decide how dispersed the droplets should be, whether they must remain isolated or become percolated, and what activation step will convert the dispersed state into a functional electrical path.</p>
@@ -111,24 +109,25 @@
             </figure>
           </div>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-4">
             <h3>4. Particle and hybrid composites: the route toward multifunctionality</h3>
             <p>Particle-filled and hybrid liquid-metal composites show how quickly the field expands once additional mechanisms are invited into the system. Conductive particles can change network formation and electrical behavior. Magnetic particles can introduce field response and magnetic loss. Ceramic or catalytic phases can create thermal, chemical, or reactive functions. In other words, once particles are introduced, the composite stops being only a soft conductor and becomes a multifunctional engineered material.</p>
             <p>This logic is especially clear in electromagnetic shielding research. Shielding is not achieved by conductivity alone. It depends on how electromagnetic waves are reflected, absorbed, scattered, or dissipated across a structured medium. That is why the shielding review organizes the field into monolithic liquid-metal frameworks, blends with conductive fillers, magnetic-particle composites, and architectured multifunctional systems. Each route represents a different strategy for controlling electromagnetic behavior while preserving the mechanical advantages that make liquid metal attractive in the first place.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-5">
             <h3>5. What students should learn before attempting a composite design</h3>
             <p>Before proposing a new liquid-metal composite, students should ask a sequence of practical questions. Is the target function electrical, thermal, magnetic, catalytic, or shielding-related? Must the liquid-metal phase remain mobile, or should it be activated into a network only after processing? Does the surrounding matrix mainly provide elasticity, interfacial stability, spatial confinement, or end-of-life reprocessability? Is the synthesis route physical, chemical, or a combination of both? Most weak composite ideas fail because these questions are answered too late or only implicitly.</p>
             <p>The best reading of the field is therefore not “what filler can I add next?” but “what limitation of pure liquid metal am I solving, and what new limitation does my composite create in return?” That tradeoff mindset is essential. A composite that improves one property may worsen processability, repeatability, or long-term stability. Mature liquid-metal research is increasingly defined by how clearly those tradeoffs are managed.</p>
           </section>
 
-          <section class="study-essay-section">
+          <section class="study-essay-section" id="chapter-6">
             <h3>6. Outlook for composite research</h3>
             <p>The outlook that emerges from the composite papers is not simply a search for more filler combinations. The more interesting direction is tighter control over interfaces and activation pathways. Researchers want composites that disperse reproducibly, form networks only when and where desired, survive repeated damage, and remain manufacturable at useful scales. Shielding studies add another layer, showing that multifunctionality will matter increasingly: the same composite may need to carry current, endure strain, spread heat, and manage electromagnetic noise within one platform.</p>
             <p>That is why composite research remains strategically important for new students. It sits at the point where fundamental liquid-metal behavior is forced to meet real engineering constraints. The best future work will likely be the work that treats interface control, process scale-up, and end-of-life reusability as part of one design problem rather than as separate afterthoughts.</p>
           </section>
         </article>
+        </div>
       </section>
 
       <section class="section card study-reading-card">

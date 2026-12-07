@@ -1,11 +1,18 @@
 <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="page-introduction">
-        <h1 class="hero-title">Publications</h1>
-        <p>Selected papers and a year-by-year <a href="#publication-archive">archive of publications and patents</a>.</p>
+      <section class="interior-intro">
+        <div class="interior-copy">
+          <h1 class="interior-title"><span class="interior-mask"><span>Publications</span></span></h1>
+          <p>Journal articles and patents from EMDP Lab, with citations and links to the original records.</p>
+        </div>
+        <nav class="interior-jumps" aria-label="On this page">
+          <a href="#selected-papers">Selected papers<span aria-hidden="true">↓</span></a>
+          <a href="#publication-archive">Search and browse by year<span aria-hidden="true">↓</span></a>
+          <a href="research.html">Research topics<span aria-hidden="true">↗</span></a>
+        </nav>
       </section>
 
-      <section class="section">
+      <section class="section" id="selected-papers">
         <div class="section-heading">
           <h2 class="section-title">Selected papers</h2>
         </div>
@@ -50,12 +57,16 @@
         </div>
       </section>
 
-      <section class="section card" id="publication-archive">
+      <section class="section" id="publication-archive">
         <div class="section-heading">
           <h2 class="section-title">Publication archive by year</h2>
-          <p class="page-intro">Expand each year to review the archive in a more readable format with venue, authors, article/page record, and DOI or source link for every entry.</p>
         </div>
-        <div id="publicationsList" class="publications" role="list"></div>
+        <form class="archive-search" data-archive-search hidden role="search" aria-label="Search publications">
+          <label for="publicationQuery">Search publications</label>
+          <input id="publicationQuery" type="search" placeholder="Title, author, journal, year, or DOI" autocomplete="off" aria-controls="publicationsList">
+          <p aria-live="polite" data-search-status></p>
+        </form>
+        <div id="publicationsList" class="publications"></div>
       </section>
 
       <section class="contact">

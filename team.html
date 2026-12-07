@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#171918">
   <title>EMDP Lab | Team</title>
   <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=e4f4fbd5b377">
+  <link rel="stylesheet" href="assets/css/style.css?v=86ff653dd687">
   <link rel="icon" href="assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
   <script src="assets/js/scripts.js" defer></script>
 </head>
@@ -40,26 +40,29 @@
 
   <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="page-introduction">
-        <h1 class="hero-title">Team</h1>
-        <p>Energy Materials Design &amp; Processing Lab<br>Department of Energy Science and Engineering, DGIST</p>
+      <section class="interior-intro interior-intro-media">
+        <div class="interior-copy">
+          <h1 class="interior-title"><span class="interior-mask"><span>Team</span></span></h1>
+          <p>Energy Materials Design &amp; Processing Lab<br>Department of Energy Science and Engineering, DGIST</p>
+        </div>
+        <a class="interior-image" href="#group-picture"><img src="assets/images/news-iupac-psk50-2026-group.webp" alt="Lab members at the IUPAC-PSK50 conference backdrop" decoding="async" fetchpriority="high"><span>IUPAC-PSK50, Busan <span aria-hidden="true">↗</span></span></a>
+        <nav class="interior-jumps" aria-label="On this page">
+          <a href="#principal-investigator">Principal investigator<span aria-hidden="true">↓</span></a>
+          <a href="#members">Current members<span aria-hidden="true">↓</span></a>
+          <a href="#alumni">Alumni<span aria-hidden="true">↓</span></a>
+        </nav>
       </section>
-      <section class="group-report" aria-labelledby="group-picture">
+      <section class="team-event" id="group-picture" aria-labelledby="group-photo-title">
+        <a class="team-event-image" href="assets/images/news-iupac-psk50-2026-photo-booth.webp"><img src="assets/images/news-iupac-psk50-2026-photo-booth.webp" alt="Photo booth prints of lab members at the IUPAC-PSK50 conference" width="1173" height="1600" loading="lazy" decoding="async"></a>
         <div>
-          <h2 id="group-picture">Group picture</h2>
-          <p class="publication-citation">28 September – 1 October 2026</p>
-          <h3>IUPAC-PSK50, Busan</h3>
-          <p>Our group at BEXCO for the 50th anniversary of the Polymer Society of Korea.</p>
+          <h2 id="group-photo-title">Group photographs</h2>
+          <p>IUPAC-PSK50, BEXCO · 28 September–1 October 2026</p>
           <a class="ref-link" href="news.html#iupac-psk50-2026">Conference report</a>
           <a class="archive-photo" href="assets/images/team-group-2026.webp">Previous group portrait · 31 March 2026</a>
         </div>
-        <div class="event-photos">
-          <img src="assets/images/news-iupac-psk50-2026-group.webp" alt="Lab members at the IUPAC-PSK50 conference backdrop" width="1199" height="1600" decoding="async" fetchpriority="high">
-          <img src="assets/images/news-iupac-psk50-2026-photo-booth.webp" alt="Photo booth prints of lab members at the same conference" width="1173" height="1600" decoding="async">
-        </div>
       </section>
 
-      <section class="section card profile">
+      <section class="section profile" id="principal-investigator">
         <div class="profile-photo">
           <img src="assets/images/team-dong-hae-ho.jpg" alt="Dong Hae Ho" decoding="async" fetchpriority="high">
         </div>
@@ -99,43 +102,45 @@
         </aside>
       </section>
 
-      <section class="section card">
-        <div class="section-heading">
-          <p class="kicker">Current members</p>
-          <h2 class="section-title">Researchers currently in the lab</h2>
-        </div>
+      <section class="section team-roster" id="members">
+        <h2 class="section-title">Current members</h2>
 
-        <h3 class="subsection-title">Postdoctoral Researchers</h3>
-        <div id="teamPostdocList" class="team-grid">
+        <div class="roster-group">
+          <h3 class="subsection-title">Postdoctoral Researchers</h3>
+          <div id="teamPostdocList" class="team-grid">
 <article class="team-card">
   <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-jeongae-kim.jpeg" alt="Jeongae Kim">
   <div class="team-content">
     <p class="kicker">Postdoctoral Researcher</p>
-    <h3>Jeongae Kim</h3>
+    <div class="member-name"><h4>Jeongae Kim</h4></div>
     <p>Her research will focus on molecular dynamics (MD), computational simulations, and machine learning (ML).</p>
   </div>
 </article>
 </div>
+        </div>
 
-        <h3 class="subsection-title">PhD Course</h3>
-        <div id="teamPhdList" class="team-grid">
+        <div class="roster-group">
+          <h3 class="subsection-title">PhD Course</h3>
+          <div id="teamPhdList" class="team-grid">
 <article class="team-card">
   <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-negasi.png" alt="Negasi Teklay Weldesemat">
   <div class="team-content">
     <p class="kicker">PhD Candidate</p>
-    <h3>Negasi Teklay Weldesemat</h3>
+    <div class="member-name"><h4>Negasi Teklay Weldesemat</h4></div>
     <p>Working on deep learning-based materials exploration and GaOx-based electronics fabrication techniques.</p>
   </div>
 </article>
 </div>
+        </div>
 
-        <h3 class="subsection-title">Combined Course (MS/PhD)</h3>
-        <div id="teamCombinedList" class="team-grid">
+        <div class="roster-group">
+          <h3 class="subsection-title">Combined Course (MS/PhD)</h3>
+          <div id="teamCombinedList" class="team-grid">
 <article class="team-card">
-  <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-jihyun-yu.jpeg" alt="Jihyun Yu">
+  <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-jihyun-yu.jpeg" alt="Jihyeon You">
   <div class="team-content">
     <p class="kicker">Integrated PhD Program</p>
-    <h3>Jihyun Yu</h3>
+    <div class="member-name"><h4>Jihyeon You</h4><span class="member-duty">Lab Manager</span></div>
     <p>Researching liquid-metal-based composites.</p>
   </div>
 </article>
@@ -143,19 +148,21 @@
   <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-in-ja-park.jpeg" alt="In Ja Park">
   <div class="team-content">
     <p class="kicker">Integrated PhD Program</p>
-    <h3>In Ja Park</h3>
+    <div class="member-name"><h4>In Ja Park</h4></div>
     <p>Researching 3D liquid-metal interconnects.</p>
   </div>
 </article>
 </div>
+        </div>
 
-        <h3 class="subsection-title">MSc Course</h3>
-        <div id="teamMscList" class="team-grid">
+        <div class="roster-group">
+          <h3 class="subsection-title">MSc Course</h3>
+          <div id="teamMscList" class="team-grid">
 <article class="team-card">
   <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-junhyeong-seo.jpeg" alt="Junhyeong Seo">
   <div class="team-content">
     <p class="kicker">Master&#39;s Program</p>
-    <h3>Junhyeong Seo</h3>
+    <div class="member-name"><h4>Junhyeong Seo</h4></div>
     <p>Researching thermal interface materials.</p>
   </div>
 </article>
@@ -163,14 +170,16 @@
   <img class="team-photo" loading="lazy" decoding="async" src="assets/images/team-juwon-lee.webp" alt="Juwon Lee">
   <div class="team-content">
     <p class="kicker">Master&#39;s Program</p>
-    <h3>Juwon Lee</h3>
+    <div class="member-name"><h4>Juwon Lee</h4></div>
 
   </div>
 </article>
 </div>
+        </div>
 
-        <h3 class="subsection-title">Internship</h3>
-        <div id="internshipList" class="team-grid">
+        <div class="roster-group">
+          <h3 class="subsection-title">Internship</h3>
+          <div id="internshipList" class="team-grid">
 <article class="team-card team-card-intern">
   <div class="team-content">
     <p class="kicker">Internship</p>
@@ -180,14 +189,11 @@
   </div>
 </article>
 </div>
+        </div>
       </section>
 
-      <section class="section card">
-        <div class="section-heading">
-          <p class="kicker">Lab history</p>
-          <h2 class="section-title">Alumni</h2>
-          <p class="page-intro">Former members and interns have explored a range of materials and device topics in the lab.</p>
-        </div>
+      <section class="section team-roster" id="alumni">
+        <h2 class="section-title">Alumni</h2>
 
         <div id="alumniList" class="team-grid">
 <article class="team-card team-card-intern">

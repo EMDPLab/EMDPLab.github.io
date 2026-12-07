@@ -69,7 +69,7 @@ test('news publishes the DGIST AI Build Week Grand Prize milestone', async () =>
 
   assert.match(news, /EMDP team wins the Grand Prize at DGIST AI Build Week/);
   assert.match(news, /서준형\/박인자\/이지현 학생 EMDP 팀이 1등/);
-  assert.match(news, /Negasi and Jihyun Yu's team also took on the challenge/);
+  assert.match(news, /Negasi and Jihyeon You's team also took on the challenge/);
   assert.match(news, /아쉽게 수상하지 못한 Negasi, 유지현 학생팀도 다음에 한번더 도전해 봅시다!/);
   assert.match(news, /Students attend the Advanced Materials Academy in Seoul/);
   assert.match(news, /한국고분자학회가 주최하는 첨단소재 아카데미/);
@@ -96,7 +96,7 @@ test('latest news teaser links to the first timeline entry and its photo', async
   assert.ok(latest[2].includes(`src="${photo[1]}"`), 'Teaser photo belongs to the latest entry');
   assert.match(news, /id="open-lab-2026-08-28"/);
   assert.match(news, /datetime="2026-08-28"/);
-  assert.ok(news.indexOf('id="open-lab-2026-08-28"') < news.indexOf('DGIST AI Build Week'));
+  assert.ok(news.indexOf('id="open-lab-2026-08-28"') < news.indexOf('id="ai-build-week-2026"'));
 });
 
 test('renderSite publishes canonical content without waiting for client-side fetches', async () => {
@@ -108,6 +108,8 @@ test('renderSite publishes canonical content without waiting for client-side fet
   assert.equal((output.match(/class="publication-item"/g) || []).length, 42);
   assert.match(team, /Negasi Teklay Weldesemat/);
   assert.match(team, /Junhyeong Seo/);
+  assert.match(team, /<h4>Jihyeon You<\/h4><span class="member-duty">Lab Manager<\/span>/);
+  assert.doesNotMatch(team, /Jihyun Yu/);
   assert.match(facility, /Tabletop digital multimeter/);
   assert.doesNotMatch(output, /publications-data\.js/);
 });
