@@ -5,12 +5,12 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://formsubmit.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action 'self' https://script.google.com https://formsubmit.co; frame-src 'none'; media-src 'self'; worker-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="EMDP Lab studies liquid metals and low-melting-point alloys for energy transport, soft electronics, and advanced materials processing.">
-  <meta name="theme-color" content="#f7fbff">
+  <meta name="description" content="Research on liquid metal–polymer interfaces, ion-based transistors, and stretchable thermal interfaces at DGIST.">
+  <meta name="theme-color" content="#faf9f5">
   <title>EMDP Lab | Research</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" href="assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
   <script src="assets/js/scripts.js" defer></script>
@@ -42,168 +42,56 @@
 
   <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="hero page-hero research-hero">
-        <div class="hero-content">
-          <p class="kicker">Liquid Metals &amp; Low-Melting Alloys</p>
-          <h1 class="hero-title">Metals that flow. Systems that endure.</h1>
-          <p class="hero-subtitle">EMDP Lab primarily studies liquid metals and low-melting-point alloys as adaptable platforms for energy transport, soft electronics, and advanced materials processing.</p>
-          <p class="hero-subtitle">We engineer alloy composition, interfaces, and phase transitions to turn fluid or easily processed metals into reliable device functions.</p>
+      <section class="page-introduction">
+        <h1 class="hero-title">Research</h1>
+        <p>At EMDP Lab we study liquid metals, low-melting-point alloys, and ion-conducting polymers. Our experiments connect the chemistry of an interface with the electrical, thermal, and mechanical properties of a device.</p>
+      </section>
+
+      <section id="liquid-metal-interfaces" class="research-spread">
+        <div class="research-copy">
+          <h2>Liquid Metal–Polymer Interface Engineering</h2>
+          <p>A liquid-metal droplet can change shape inside a polymer. How it wets the polymer and adheres to it affects whether neighboring droplets stay in contact as the composite stretches.</p>
+          <p>We vary the alloy composition, the surface oxide, and the chemistry of the surrounding polymer to tune wetting, adhesion, and electrical continuity. These measurements guide our search for other uses of liquid metals, including reprocessable conductors and soft materials for heat transport.</p>
+          <a class="ref-link" href="https://doi.org/10.1002/adma.202501341">Related paper in <cite>Advanced Materials</cite></a>
         </div>
-        <figure class="research-hero-media">
-          <img src="assets/images/research-hero-liquid-metal-alloys.webp" alt="Reflective liquid metal flowing around a crystalline low-melting alloy specimen" width="1024" height="1536" decoding="async" fetchpriority="high">
-          <figcaption>Phase behavior, interface control, and processing come together in one materials platform.</figcaption>
+        <figure>
+          <img src="assets/images/research-liquid-metal-composite.webp" alt="Selectively activated conductive region in a liquid-metal composite" loading="lazy" decoding="async" width="1840" height="1598">
+          <figcaption>Selectively activated conducting paths in a liquid-metal composite.</figcaption>
         </figure>
       </section>
 
-      <section class="section">
-        <div class="feature-grid">
-          <article class="feature-card">
-            <p class="kicker">Materials &amp; Process</p>
-            <h3>Build the material system</h3>
-            <p>Students work on synthesis, formulation, interfacial control, and process tuning rather than only running downstream tests.</p>
-          </article>
-          <article class="feature-card">
-            <p class="kicker">Characterization</p>
-            <h3>Prove what changed</h3>
-            <p>Electrical, thermal, and reliability measurements are treated as evidence for mechanism and process quality, not just a checklist.</p>
-          </article>
-          <article class="feature-card">
-            <p class="kicker">Translation</p>
-            <h3>Connect to devices and output</h3>
-            <p>The research is framed so material advances can support functioning devices, credible claims, and eventually strong publications.</p>
-          </article>
+      <section id="ion-based-transistors" class="research-spread">
+        <div class="research-copy">
+          <h2>Ion-Based Transistors</h2>
+          <p>In an electrolyte-gated transistor, a gate voltage redistributes mobile ions and changes the current through a semiconductor channel. The electrolyte and its contact with the channel influence how quickly the device switches and how much its response depends on earlier voltages.</p>
+          <p>We examine how electrolyte composition and the channel interface affect switching speed, hysteresis, and operation at low voltages. Transfer curves and time-resolved current measurements let us compare these effects.</p>
         </div>
+        <figure>
+          <img src="assets/images/facility-transistor-suite.jpg" alt="The lab’s Keithley 2612B transistor measurement setup" loading="lazy" decoding="async">
+          <figcaption>Keithley 2612B setup for measuring transistor transfer and output characteristics.</figcaption>
+        </figure>
       </section>
 
-      <section class="section card research-topic">
-        <div id="soft-interconnects" class="research-topic-card">
-          <div class="topic-media">
-            <figure class="photo-item topic-lead">
-              <img class="topic-visual" src="assets/images/research-liquid-metal-extreme.webp" alt="Stretchable liquid-metal interconnect running through a transparent soft channel" width="1536" height="1024" loading="lazy" decoding="async">
-              <figcaption>Liquid-metal channels can carry signals through soft structures that bend and stretch.</figcaption>
-            </figure>
-            <figure class="photo-item topic-thumb">
-              <img class="topic-visual media-contain" src="assets/images/research-soft-via.png" alt="Liquid-metal via formed from connected microdroplets in a soft composite" width="416" height="224" loading="lazy" decoding="async">
-              <figcaption>Liquid-metal microdroplets form a soft via for polymer-compatible routing.</figcaption>
-            </figure>
-            <figure class="photo-item topic-thumb">
-              <img class="topic-visual media-contain" src="assets/images/research-liquid-metal-composite.webp" alt="Liquid-metal composite structure with a selectively activated conductive region" width="1840" height="1598" loading="lazy" decoding="async">
-              <figcaption>Composite processing creates localized conductive paths without losing compliance.</figcaption>
-            </figure>
-          </div>
-          <article class="topic-content">
-            <p class="kicker">Theme 01</p>
-            <h2 class="section-title">Liquid-Metal Vias for Soft Interconnects</h2>
-            <p class="topic-summary"><strong>Problem.</strong> Conventional through-connections and rigid conductors can fracture when soft substrates bend, stretch, or change shape. Liquid-metal vias offer a route to carry signals through compliant polymer structures while preserving electrical continuity.</p>
-            <p class="topic-detail"><strong>Approach.</strong> The lab designs liquid-metal microdroplet networks, via formation, interface adhesion, and activation processes so conductive paths can be placed where flexible devices need them.</p>
-            <ul class="topic-points">
-              <li>Form vertical and lateral liquid-metal vias inside polymer-compatible structures.</li>
-              <li>Keep conductors continuous through bending, stretching, and repeated deformation.</li>
-              <li>Link materials formulation and processing to reliable soft interconnects.</li>
-            </ul>
-            <div class="topic-tags" aria-label="Topic keywords">
-              <span class="topic-tag">Liquid-Metal Vias</span>
-              <span class="topic-tag">Soft Interconnects</span>
-              <span class="topic-tag">Stretchable Electronics</span>
-              <span class="topic-tag">Interface Engineering</span>
-            </div>
-          </article>
+      <section id="thermal-interfaces" class="research-spread">
+        <div class="research-copy">
+          <h2>Stretchable Liquid-Metal Thermal Interfaces</h2>
+          <p>When a flexible assembly bends, gaps can open between a heat source and its heat spreader. We study how liquid-metal pathways in a compliant polymer carry heat while the surfaces move.</p>
+          <p>We vary the distribution of metal within the composite and examine how deformation changes its thermal conductivity and contact resistance.</p>
         </div>
-      </section>
-
-      <section class="section card research-topic">
-        <div id="self-healing-energy" class="research-topic-card reverse">
-          <div class="topic-media">
-            <figure class="photo-item topic-lead">
-              <img class="topic-visual media-contain" src="assets/images/research-ionic-teg-figure-1.webp" alt="Figure 1 from a paper showing a fully self-healable ionic thermoelectric generator and selective ion transport" width="1540" height="1280" loading="lazy" decoding="async">
-              <figcaption>Figure 1. Zwitterionic copolymer design selectively boosts ionic transport in a self-healable thermoelectric generator. <a href="assets/images/research-ionic-teg-figure-1.webp" target="_blank">Open full-resolution figure.</a></figcaption>
-            </figure>
-            <figure class="photo-item topic-thumb">
-              <img class="topic-visual media-contain" src="assets/images/research-ionic-teg-figure-2.webp" alt="Figure 2 from a paper showing characterization of a liquid-metal-based pressure-activated self-healing electrode" width="1540" height="700" loading="lazy" decoding="async">
-              <figcaption>Figure 2. Characterization of the LM-based pressure-activated self-healing electrode, including stretchability, resistance, healing, and cyclic loading. <a href="assets/images/research-ionic-teg-figure-2.webp" target="_blank">Open full-resolution figure.</a></figcaption>
-            </figure>
-            <figure class="photo-item topic-thumb">
-              <img class="topic-visual media-contain" src="assets/images/research-ionic-teg-figure-5.webp" alt="Figure 5 from a paper showing fabrication and reconfiguration of modular ionic thermoelectric generators" width="1540" height="1180" loading="lazy" decoding="async">
-              <figcaption>Figure 5. Demonstration of reconfigurable ionic TEG systems fabricated in series and modified through cutting and self-healing. <a href="assets/images/research-ionic-teg-figure-5.webp" target="_blank">Open full-resolution figure.</a></figcaption>
-            </figure>
-          </div>
-          <article class="topic-content">
-            <p class="kicker">Theme 02</p>
-            <h2 class="section-title">Self-Healable Ionic Thermoelectric Generators</h2>
-            <p class="topic-summary"><strong>Problem.</strong> High-output ionic thermoelectric systems need controlled ion motion, while wearable devices must also survive damage, stretch, and repeated thermal cycling.</p>
-            <p class="topic-detail"><strong>Approach.</strong> Zwitterionic copolymer ionogels selectively promote cation or anion transport, while a liquid-metal-based self-healing electrode connects p/n legs in series to create a reconfigurable output. Here, liquid metal functions as the deformable electrode; Theme 03 focuses separately on thermal-interface heat transfer.</p>
-            <ul class="topic-points">
-              <li>Tune cation and anion diffusion through polymer-side-chain interactions.</li>
-              <li>Pair self-healing ionogels with liquid-metal electrode pathways.</li>
-              <li>Validate output, energy density, and modular reconfiguration at device level.</li>
-            </ul>
-            <div class="topic-tags" aria-label="Topic keywords">
-              <span class="topic-tag">Zwitterionic Gels</span>
-              <span class="topic-tag">Ionic TEGs</span>
-              <span class="topic-tag">Self-Healing</span>
-              <span class="topic-tag">Energy Conversion</span>
-            </div>
-            <p class="topic-source"><strong>Source paper.</strong> Ho et al., <cite>Zwitterionic Polymer Gel-Based Fully Self-Healable Ionic Thermoelectric Generators with Pressure-Activated Electrodes</cite>, Advanced Energy Materials 13, 2301133 (2023). <a href="https://doi.org/10.1002/aenm.202301133" target="_blank" rel="noreferrer">DOI: 10.1002/aenm.202301133</a></p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section card research-topic">
-        <div id="thermal-interfaces" class="research-topic-card">
-          <div class="topic-media topic-media-single">
-            <figure class="photo-item topic-lead">
-              <img class="topic-visual media-contain" src="assets/images/research-liquid-metal-tim-concept.webp" alt="Concept illustration of a liquid-metal and polymer thermal interface between a heat source and a compliant heat spreader" width="1536" height="1024" loading="lazy" decoding="async">
-              <figcaption>Concept illustration of a liquid-metal/polymer thermal interface bridging a heat source and a compliant heat spreader; not experimental data.</figcaption>
-            </figure>
-          </div>
-          <article class="topic-content">
-            <p class="kicker">Theme 03</p>
-            <h2 class="section-title">Stretchable Liquid-Metal Thermal Interfaces</h2>
-            <p class="topic-summary"><strong>Problem.</strong> Thermal interfaces must keep contact with hot and cold surfaces while assemblies bend, stretch, or move. Rigid pads and brittle interlayers can lose conformity as the geometry changes.</p>
-            <p class="topic-detail"><strong>Approach.</strong> The lab studies liquid-metal/polymer composite TIMs that combine liquid thermal pathways with a compliant matrix, allowing the interface to deform, conform, and adapt to wearable and mechanically dynamic systems. The design questions span formulation, wetting and adhesion, interfacial resistance, and cycling reliability.</p>
-            <ul class="topic-points">
-              <li>Keep thermal contact as substrates bend, stretch, and change shape.</li>
-              <li>Engineer composite compliance, adhesion, and interface stability.</li>
-              <li>Measure heat transfer and reliability under realistic mechanical deformation.</li>
-            </ul>
-            <div class="topic-tags" aria-label="Topic keywords">
-              <span class="topic-tag">Thermal Interface Materials</span>
-              <span class="topic-tag">Stretchable Composites</span>
-              <span class="topic-tag">Liquid Metal</span>
-              <span class="topic-tag">Wearable Devices</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section card join-panel">
-        <div class="section-heading">
-          <p class="kicker">Student fit</p>
-          <h2 class="section-title">Find a research direction you can own</h2>
-          <p class="page-intro">If one of these themes is a match, the application process can focus quickly on defining a realistic first project and milestone.</p>
-        </div>
-        <div class="cta-strip">
-          <a class="cta-link" href="apply.html">Discuss a Project</a>
-          <a class="cta-link alt" href="team.html">Meet the Team</a>
-        </div>
+        <figure>
+          <img src="assets/images/research-liquid-metal-tim-concept.webp" alt="Illustration of a compliant liquid-metal composite between a heat source and a heat spreader" width="1536" height="1024" loading="lazy" decoding="async">
+          <figcaption>Concept illustration of a compliant thermal interface between a heat source and a heat spreader.</figcaption>
+        </figure>
       </section>
 
       <section class="contact">
         <div class="contact-grid">
-          <div>
-            <p class="kicker">Contact</p>
-            <h2>Talk through a potential project</h2>
-            <p>333, Techno jungang-daero, Hyeonpung-eup, Dalseong-gun, Daegu, Republic of Korea, 42988</p>
-            <p><a href="mailto:hodh123@dgist.ac.kr">hodh123@dgist.ac.kr</a></p>
-            <p>If you are interested in one of these themes, leave your email and the lab can follow up.</p>
-          </div>
-          <div>
-            <form class="interest-form">
-              <label for="interestEmailResearch">Leave your email for follow-up</label>
-              <input id="interestEmailResearch" type="email" required placeholder="you@example.com">
-              <button type="submit">Send Interest</button>
-            </form>
-          </div>
+          <div><h2>Research enquiries</h2><p><a href="mailto:hodh123@dgist.ac.kr">hodh123@dgist.ac.kr</a></p><p><a href="research-facility.html">Laboratory instruments</a> &nbsp;·&nbsp; <a href="apply.html">Student applications</a></p></div>
+          <form class="interest-form">
+            <label for="interestEmailResearch">Request a reply by email</label>
+            <input id="interestEmailResearch" type="email" required placeholder="you@example.com">
+            <button type="submit">Send request</button>
+          </form>
         </div>
       </section>
     </div>

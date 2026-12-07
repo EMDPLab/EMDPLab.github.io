@@ -1,10 +1,73 @@
 [
   {
+    "number": 40,
+    "name": "Flat dome illuminator",
+    "manufacturer": "",
+    "model": "",
+    "spec": "Diffuse illumination for microscopy"
+  },
+  {
+    "number": 39,
+    "name": "Heat press",
+    "manufacturer": "",
+    "model": "",
+    "spec": "Thermal pressing of samples"
+  },
+  {
+    "number": 38,
+    "name": "Laboratory centrifuge",
+    "manufacturer": "",
+    "model": "H1850",
+    "spec": "Sample separation"
+  },
+  {
+    "number": 37,
+    "name": "UV light meter",
+    "manufacturer": "",
+    "model": "LS125",
+    "spec": "UV irradiance measurement"
+  },
+  {
+    "number": 36,
+    "name": "Eight-channel temperature measurement system",
+    "manufacturer": "",
+    "model": "",
+    "spec": "Multi-point temperature measurements"
+  },
+  {
+    "number": 35,
+    "name": "Arbitrary function generator",
+    "manufacturer": "Tektronix",
+    "model": "AFG1022",
+    "spec": "Electrical waveform generation"
+  },
+  {
+    "number": 34,
+    "name": "LCR meter",
+    "manufacturer": "OWON",
+    "model": "LCR2300",
+    "spec": "Inductance, capacitance, and resistance"
+  },
+  {
+    "number": 33,
+    "name": "Thermal conductivity analyzer",
+    "manufacturer": "",
+    "model": "MP-V",
+    "spec": "Thermal transport measurements"
+  },
+  {
+    "number": 32,
+    "name": "Universal testing machine",
+    "manufacturer": "Shimadzu",
+    "model": "AGS-V",
+    "spec": "Mechanical testing of material specimens"
+  },
+  {
     "number": 31,
     "name": "Tabletop digital multimeter",
-    "manufacturer": "Kiethley",
-    "model": "DM65000",
-    "spec": "6 1/2 Digit benchtop"
+    "manufacturer": "Keithley",
+    "model": "DMM6500",
+    "spec": "6½-digit benchtop multimeter"
   },
   {
     "number": 30,
