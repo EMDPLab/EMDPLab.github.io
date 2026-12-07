@@ -69,8 +69,8 @@ strong { font-weight: 800; }
   top: 0;
   z-index: 100;
   color: var(--ink);
-  background: var(--surface);
-  border-bottom: 1px solid var(--line-dark);
+  background: #eaedec;
+  border-bottom: 1px solid #c4cbc8;
 }
 .nav-wrap {
   min-height: 76px;
@@ -101,8 +101,8 @@ strong { font-weight: 800; }
   border-bottom: 2px solid transparent;
 }
 .nav-link:hover, .nav-link[aria-current="page"] { color: var(--signal-dark); border-bottom-color: currentColor; }
-.nav-link-cta { margin-left: 0.55rem; padding-inline: 1rem; color: var(--ink); background: var(--signal); border: 1px solid var(--signal); }
-.nav-link-cta:hover, .nav-link-cta.active { color: var(--ink); background: var(--signal); border-color: var(--signal); }
+.nav-link-cta { margin-left: .55rem; padding-inline: 1rem; color: var(--ink); background: transparent; border: 1px solid #627773; }
+.nav-link-cta:hover, .nav-link-cta.active { color: white; background: var(--ink); border-color: var(--ink); }
 .menu-toggle {
   display: none;
   justify-self: end;
@@ -273,7 +273,7 @@ html:lang(ko) .hero-title { letter-spacing: -0.025em; }
   padding-block: clamp(2.5rem, 6vw, 5.5rem);
   border-bottom: 1px solid var(--ink);
 }
-.page-introduction .hero-title { max-width: none; font-family: var(--font-serif); font-weight: 400; line-height: 1.08; }
+.page-introduction .hero-title { max-width: none; font-weight: 500; letter-spacing: -.07em; line-height: 1.03; }
 .page-introduction p { max-width: 60ch; color: var(--muted-dark); }
 .page-introduction p + p { margin-top: .65rem; }
 @media (max-width: 760px) {
