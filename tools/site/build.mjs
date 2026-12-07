@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -179,7 +180,7 @@ function renderHead(definition, prefix, options = {}) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="${prefix}assets/css/style.css">
+  <link rel="stylesheet" href="${prefix}assets/css/style.css?v=${options.styleVersion}">
   <link rel="icon" href="${prefix}assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
 ${extraScripts ? `${extraScripts}\n` : ''}${moduleScripts ? `${moduleScripts}\n` : ''}  <script src="${prefix}assets/js/scripts.js" defer></script>
 </head>`;
@@ -344,15 +345,20 @@ function renderPublicationsRedirect(options = {}) {
 
 export async function renderSite(options = {}) {
   const rendered = new Map();
-  const [publications, team, instruments, translations, analytics] = await Promise.all([
+  const [publications, team, instruments, translations, analytics, css] = await Promise.all([
     readFile(path.join(rootDir, 'data/publications-data.json'), 'utf8').then(JSON.parse),
     readFile(path.join(rootDir, 'data/team-data.json'), 'utf8').then(JSON.parse),
     readFile(path.join(rootDir, 'data/instruments-data.json'), 'utf8').then(JSON.parse),
     readFile(path.join(rootDir, 'data/i18n-ko.json'), 'utf8').then(JSON.parse),
-    readFile(path.join(rootDir, 'data/analytics.json'), 'utf8').then(JSON.parse)
+    readFile(path.join(rootDir, 'data/analytics.json'), 'utf8').then(JSON.parse),
+    renderStyles()
   ]);
 
-  const pageOptions = { ...options, ...analyticsOptions(options.analytics || analytics) };
+  const pageOptions = {
+    ...options,
+    ...analyticsOptions(options.analytics || analytics),
+    styleVersion: createHash('sha256').update(css).digest('hex').slice(0, 12)
+  };
 
   for (const definition of pageDefinitions) {
     const mainSource = await readFile(path.join(sourceDir, definition.route), 'utf8');
