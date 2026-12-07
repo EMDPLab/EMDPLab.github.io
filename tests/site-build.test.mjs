@@ -15,7 +15,7 @@ test('renderSite produces every public route through one shared shell', async ()
     assert.equal((html.match(/<header class="site-header">/g) || []).length, 1, route);
     assert.equal((html.match(/<footer class="site-footer">/g) || []).length, 1, route);
     assert.match(html, /<meta name="description" content="[^"]+">/, route);
-    assert.match(html, /<meta name="theme-color" content="#f7fbff">/, route);
+    assert.match(html, /<meta name="theme-color" content="#faf9f5">/, route);
     assert.match(html, new RegExp(`<html lang="${route === 'apply.html' ? 'ko' : 'en'}">`), route);
     assert.doesNotMatch(html, /id="languageToggle"/, route);
     assert.doesNotMatch(html, /assets\/js\/i18n\.js/, route);
@@ -41,31 +41,22 @@ test('translation catalog covers shared navigation and application essentials', 
   assert.equal(catalog.pages['apply.html']['Submit Application'], '지원서 보내기');
 });
 
-test('research hero leads with the lab liquid-metal and low-melting-alloy focus', async () => {
+test('home links to the three current research themes and their supporting illustrations', async () => {
   const pages = await renderSite();
+  const home = pages.get('index.html');
   const research = pages.get('research.html');
-
-  assert.match(research, /Liquid Metals &amp; Low-Melting Alloys/);
-  assert.match(research, /primarily studies liquid metals and low-melting-point alloys/);
-  assert.match(research, /assets\/images\/research-hero-liquid-metal-alloys\.webp/);
-});
-
-test('research themes keep the requested media assignments in the shared light theme', async () => {
-  const pages = await renderSite();
-  const research = pages.get('research.html');
-  const css = await renderStyles();
-  const topicSections = [...research.matchAll(/<section class="section card research-topic">[\s\S]*?<\/section>/g)].map((match) => match[0]);
-  const themeOne = topicSections.find((section) => /<p class="kicker">Theme 01<\/p>/.test(section)) || '';
-  const themeThree = topicSections.find((section) => /<p class="kicker">Theme 03<\/p>/.test(section)) || '';
-
-  assert.match(themeOne, /assets\/images\/research-soft-via\.png/);
-  assert.match(themeOne, /assets\/images\/research-liquid-metal-composite\.webp/);
-  assert.match(themeThree, /Thermal Interface Materials|thermal interface material/i);
-  assert.match(themeThree, /assets\/images\/research-liquid-metal-tim-concept\.webp/);
-  assert.equal((themeThree.match(/research-liquid-metal-tim-concept\.webp/g) || []).length, 1);
-  assert.match(css, /body\s*\{[\s\S]*?background:\s*var\(--surface\)/);
-  assert.match(css, /\.site-header\s*\{[\s\S]*?background:\s*rgba\(255, 255, 255, 0\.94\)/);
-  assert.doesNotMatch(css, /body\[data-page="research"\]/);
+  const themes = [
+    ['liquid-metal-interfaces', 'Liquid Metal–Polymer Interface Engineering', 'research-liquid-metal-composite.webp'],
+    ['ion-based-transistors', 'Ion-Based Transistors', 'facility-transistor-suite.jpg'],
+    ['thermal-interfaces', 'Stretchable Liquid-Metal Thermal Interfaces', 'research-liquid-metal-tim-concept.webp']
+  ];
+  for (const [id, title, image] of themes) {
+    assert.ok(home.includes(`href="research.html#${id}"`), id);
+    const section = research.split(`<section id="${id}"`)[1]?.split('</section>')[0];
+    assert.ok(section?.includes(`<h2>${title}</h2>`), title);
+    assert.ok(section.includes(`src="assets/images/${image}"`), image);
+  }
+  assert.doesNotMatch(research, /Self-Healable Ionic Thermoelectric Generators|Liquid-Metal Vias for Soft Interconnects/);
 });
 
 test('news publishes the DGIST AI Build Week Grand Prize milestone', async () => {
@@ -136,11 +127,11 @@ test('renderStyles emits one compact current design system', async () => {
   assert.match(css, /prefers-reduced-motion/);
 });
 
-test('hero headings use the clean sans display treatment', async () => {
-  const css = await renderStyles();
-
-  assert.match(css, /\.hero-title\s*\{[^}]*font-family:\s*var\(--font-sans\)/s);
-  assert.match(css, /\.ref-hero-copy h1\s*\{[^}]*font-family:\s*var\(--font-sans\)/s);
+test('the team page identifies its group photo and links to the matching news story', async () => {
+  const pages = await renderSite();
+  const team = pages.get('team.html');
+  assert.match(team, /src="assets\/images\/news-iupac-psk50-2026-group\.webp"/);
+  assert.ok(team.includes('href="news.html#iupac-psk50-2026"'));
 });
 
 test('published pages omit editorial layout commentary', async () => {

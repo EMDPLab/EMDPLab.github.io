@@ -37,7 +37,7 @@ export const pageDefinitions = [
     route: 'research.html',
     page: 'research',
     title: 'EMDP Lab | Research',
-    description: 'EMDP Lab studies liquid metals and low-melting-point alloys for energy transport, soft electronics, and advanced materials processing.'
+    description: 'Research on liquid metal–polymer interfaces, ion-based transistors, and stretchable thermal interfaces at DGIST.'
   },
   {
     route: 'research-facility.html',
@@ -173,11 +173,11 @@ function renderHead(definition, prefix, options = {}) {
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${definition.description}">
-  <meta name="theme-color" content="#f7fbff">
+  <meta name="theme-color" content="#faf9f5">
   <title>${definition.title}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="${prefix}assets/css/style.css">
   <link rel="icon" href="${prefix}assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
 ${extraScripts ? `${extraScripts}\n` : ''}${moduleScripts ? `${moduleScripts}\n` : ''}  <script src="${prefix}assets/js/scripts.js" defer></script>
