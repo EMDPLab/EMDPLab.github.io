@@ -18,7 +18,7 @@ test('renderSite produces every public route through one shared shell', async ()
     assert.equal((html.match(/<header class="site-header">/g) || []).length, 1, route);
     assert.equal((html.match(/<footer class="site-footer">/g) || []).length, 1, route);
     assert.match(html, /<meta name="description" content="[^"]+">/, route);
-    assert.match(html, /<meta name="theme-color" content="#faf9f5">/, route);
+    assert.match(html, /<meta name="theme-color" content="#171918">/, route);
     assert.match(html, new RegExp(`<html lang="${route === 'apply.html' ? 'ko' : 'en'}">`), route);
     assert.doesNotMatch(html, /id="languageToggle"/, route);
     assert.doesNotMatch(html, /assets\/js\/i18n\.js/, route);

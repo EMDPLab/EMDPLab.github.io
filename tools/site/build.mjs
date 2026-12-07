@@ -25,7 +25,6 @@ export const pageDefinitions = [
   {
     route: 'index.html',
     page: 'home',
-    scripts: ['assets/js/material-study.js'],
     title: 'EMDP Lab | Energy Materials Design and Processing',
     description: 'EMDP Lab at DGIST develops energy materials, interfaces, and processing routes for durable devices.'
   },
@@ -175,11 +174,9 @@ function renderHead(definition, prefix, options = {}) {
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="${definition.description}">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#171918">
   <title>${definition.title}</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="preload" href="${prefix}assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${prefix}assets/css/style.css?v=${options.styleVersion}">
   <link rel="icon" href="${prefix}assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
 ${extraScripts ? `${extraScripts}\n` : ''}${moduleScripts ? `${moduleScripts}\n` : ''}  <script src="${prefix}assets/js/scripts.js" defer></script>
@@ -191,7 +188,7 @@ function renderHeader(definition, prefix) {
     .map(([key, href, label]) => {
       const cta = key === 'apply' ? ' nav-link-cta' : '';
       const current = key === definition.page ? ' aria-current="page"' : '';
-      return `        <a class="nav-link${cta}" data-nav="${key}" href="${prefix}${href}"${current}>${label}</a>`;
+      return `        <a class="nav-link${cta}" data-nav="${key}" href="${prefix}${href}"${current}><span class="nav-window"><span class="nav-type">${label}</span></span></a>`;
     })
     .join('\n');
 
@@ -200,8 +197,8 @@ function renderHeader(definition, prefix) {
       <a class="brand" href="${prefix}index.html" aria-label="EMDP Lab Home">
         <img class="brand-logo" src="${prefix}assets/images/EMDP_Lab_logo.svg" alt="EMDP Lab logo" width="64" height="64">
         <span>
-          <span class="brand-wordmark">EMDP LAB</span>
-          <span class="brand-meta">Energy Materials Design &amp; Processing Lab</span>
+          <span class="brand-wordmark">${definition.page === 'home' ? 'DGIST' : 'EMDP LAB'}</span>
+          <span class="brand-meta">${definition.page === 'home' ? 'Energy Science and Engineering' : 'Energy Materials Design &amp; Processing Lab'}</span>
         </span>
       </a>
       <nav id="siteNav" class="site-nav" aria-label="Primary">
