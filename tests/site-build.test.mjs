@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
@@ -8,9 +9,11 @@ test('renderSite produces every public route through one shared shell', async ()
   const pages = await renderSite();
 
   assert.equal(pages.size, 12);
+  const styleVersion = createHash('sha256').update(await renderStyles()).digest('hex').slice(0, 12);
 
   for (const [route, html] of pages) {
     if (route === 'publications.html') continue;
+    assert.ok(html.includes(`assets/css/style.css?v=${styleVersion}`), route);
 
     assert.equal((html.match(/<header class="site-header">/g) || []).length, 1, route);
     assert.equal((html.match(/<footer class="site-footer">/g) || []).length, 1, route);
