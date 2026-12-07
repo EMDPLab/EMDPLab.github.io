@@ -348,7 +348,6 @@
       "EMDP Lab held its Open Lab event on Saturday, March 28, 2026. Visitors were welcomed into the lab space to see the research environment, facilities, and ongoing work of the group.": "EMDP Lab은 2026년 3월 28일 토요일 Open Lab 행사를 열었습니다. 방문자들에게 연구 환경과 시설, 진행 중인 연구를 소개했습니다.",
       "March 2026": "2026년 3월",
       "Three new students joined the lab": "세 명의 새 학생이 연구실에 합류했습니다",
-      "EMDP Lab welcomed three new student members in March 2026. Jihyun Yu and In Ja Park joined the integrated PhD track, and Junhyeong Seo joined the master's course, strengthening the lab's momentum in materials design, process development, and experimental execution.": "2026년 3월 유 지현 학생과 박 인자 학생이 석박사통합과정으로, 서 준형 학생이 석사과정으로 합류했습니다. 소재 설계와 공정 개발, 실험 수행 역량이 더욱 강화되었습니다.",
       "Fall 2025": "2025년 가을",
       "Welcome to the new PhD student": "새 박사과정 학생을 환영합니다",
       "Negasi Teklay Weldesemat joined the lab as a PhD candidate for the Fall 2025 semester. His work will focus on deep learning-based material exploration and related electronic materials questions.": "Negasi Teklay Weldesemat 학생이 2025년 가을학기 박사과정으로 합류했습니다. 딥러닝 기반 소재 탐색과 관련 전자재료 연구를 수행합니다.",
@@ -371,7 +370,8 @@
       "The current phase is a good one for students who want direct contact with the PI and the chance to shape the lab's technical culture as it grows.": "지도교수와 직접 소통하고 성장하는 연구실의 기술 문화를 함께 만들고 싶은 학생에게 좋은 시기입니다.",
       "Explore Research Topics": "연구 주제 살펴보기",
       "Ask about openings and timing": "모집 여부와 시기 문의",
-      "If you want to join while the lab is still growing, leave your email for follow-up.": "성장 중인 연구실에 합류하고 싶다면 이메일을 남겨주세요."
+      "If you want to join while the lab is still growing, leave your email for follow-up.": "성장 중인 연구실에 합류하고 싶다면 이메일을 남겨주세요.",
+      "EMDP Lab welcomed three new student members in March 2026. Jihyeon You and In Ja Park joined the integrated PhD track, and Junhyeong Seo joined the master's course, strengthening the lab's momentum in materials design, process development, and experimental execution.": "2026년 3월 유지현 학생과 박 인자 학생이 석박사통합과정으로, 서 준형 학생이 석사과정으로 합류했습니다. 소재 설계와 공정 개발, 실험 수행 역량이 더욱 강화되었습니다."
     },
     "apply.html": {
       "EMDP Lab | Apply": "EMDP Lab | 지원",
@@ -397,7 +397,10 @@
       "Applications by email": "이메일 지원 및 문의",
       "EMDP Lab Application": "EMDP Lab Application",
       "Send your introduction and CV to either address below.": "아래 이메일 주소 중 한 곳으로 자기소개와 이력서를 보내 주세요.",
-      "Email subject": "메일 제목"
+      "Email subject": "메일 제목",
+      "We accept enquiries for internships, undergraduate research, and MSc and PhD study. After reviewing your CV and introduction, we will email shortlisted applicants to arrange a meeting.": "인턴, 학부연구생, 석사·박사과정에 지원할 수 있습니다. 이력서와 자기소개를 검토한 뒤 면담 대상자에게 이메일로 연락드립니다.",
+      "Research topics": "연구 주제",
+      "On this page": "이 페이지에서"
     },
     "study/index.html": {
       "EMDP Lab | Study Liquid Metal": "EMDP Lab | 액체금속 학습",

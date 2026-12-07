@@ -1,26 +1,21 @@
 <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="hero page-hero study-hero handbook-hero">
-        <div class="hero-content">
-          <p class="kicker">Property Atlas</p>
-          <h1 class="hero-title">Liquid Metal Handbook</h1>
-          <p class="hero-subtitle">This page is designed like a handbook: compare major properties quickly, then connect each property to why it matters in composites, devices, and experimental design.</p>
-          <p class="hero-subtitle">The values shown here are organized from the review papers, mainly the 2024 droplet review and the 2020 composite review, with water kept as an intuitive baseline.</p>
+      <section class="interior-intro">
+        <div class="interior-copy">
+          <h1 class="interior-title"><span class="interior-mask"><span>Liquid metal</span></span> <span class="interior-mask"><span class="interior-line-next">handbook</span></span></h1>
+          <p>Compare gallium, EGaIn, and Galinstan with water as a reference.</p>
         </div>
-        <aside class="hero-panel study-hero-panel">
-          <p class="panel-label">How to read the handbook</p>
-          <ul class="meta-list">
-            <li>Use the graph to compare materials.</li>
-            <li>Read the implication note for design meaning.</li>
-            <li>Connect the property to droplets, composites, and devices.</li>
-          </ul>
-        </aside>
+        <nav class="interior-jumps" aria-label="On this page">
+          <a href="#property-explorer">Property explorer<span aria-hidden="true">↓</span></a>
+          <a href="#property-families">Property families<span aria-hidden="true">↓</span></a>
+          <a href="#design-decisions">Design decisions<span aria-hidden="true">↓</span></a>
+        </nav>
       </section>
 
       <section class="study-subnav-shell">
         <nav class="study-subnav" aria-label="Study pages">
           <a class="study-subnav-link" href="index.html">Overview</a>
-          <a class="study-subnav-link is-active" href="handbook.html">Handbook</a>
+          <a class="study-subnav-link is-active" aria-current="page" href="handbook.html">Handbook</a>
           <a class="study-subnav-link" href="composites.html">Composites</a>
           <a class="study-subnav-link" href="devices.html">Devices</a>
         </nav>
@@ -38,7 +33,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" id="property-families">
         <div class="section-heading">
           <p class="kicker">Property families</p>
           <h2 class="section-title">A fast interpretation layer for students</h2>
@@ -92,7 +87,7 @@
         </div>
       </section>
 
-      <section class="section card">
+      <section class="section card" id="design-decisions">
         <div class="section-heading">
           <p class="kicker">Rule-of-thumb guide</p>
           <h2 class="section-title">From property to design decision</h2>

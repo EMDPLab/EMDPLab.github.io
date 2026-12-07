@@ -9,8 +9,9 @@
   <meta name="theme-color" content="#171918">
   <title>EMDP Lab | Facility</title>
   <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=e4f4fbd5b377">
+  <link rel="stylesheet" href="assets/css/style.css?v=86ff653dd687">
   <link rel="icon" href="assets/images/EMDP_Lab_logo.svg" type="image/svg+xml">
+  <script src="assets/js/archive-search.js" defer></script>
   <script src="assets/js/scripts.js" defer></script>
 </head>
 <body data-page="facility">
@@ -40,23 +41,30 @@
 
   <main id="main-content" tabindex="-1">
     <div class="container">
-      <section class="page-introduction">
-        <h1 class="hero-title">Facilities</h1>
-        <p>We prepare composite samples, fabricate devices, and measure their electrical, thermal, and mechanical properties in the lab. <a href="#instrument-list">Browse the instrument list</a>.</p>
+      <section class="interior-intro">
+        <div class="interior-copy">
+          <h1 class="interior-title"><span class="interior-mask"><span>Facilities</span></span></h1>
+          <p>Sample preparation, device fabrication, and electrical, thermal, and mechanical characterization at DGIST.</p>
+        </div>
+        <nav class="interior-jumps" aria-label="On this page">
+          <a href="#transistor-bench">Transistor measurement<span aria-hidden="true">↓</span></a>
+          <a href="#lab-gallery">Lab photographs<span aria-hidden="true">↓</span></a>
+          <a href="#instrument-list">Find an instrument<span aria-hidden="true">↓</span></a>
+        </nav>
       </section>
 
-      <section class="section">
+      <section class="section" id="lab-gallery">
         <div class="section-heading">
           <h2 class="section-title">Inside the lab</h2>
         </div>
         <div class="photo-grid facility-gallery">
+          <figure class="photo-item" id="transistor-bench">
+            <img src="assets/images/facility-transistor-suite.jpg" alt="Transistor Measurement Suite" fetchpriority="high" decoding="async">
+            <figcaption><strong>Transistor Measurement Suite</strong><span>Keithley 2612B-based setup for transfer curves, output curves, and repeatable electrical testing of devices.</span><a href="research.html#ion-based-transistors">Ion-based transistor research</a></figcaption>
+          </figure>
           <figure class="photo-item">
             <img src="assets/images/facility-digital-microscope.jpg" alt="Digital Microscopy" loading="lazy" decoding="async">
             <figcaption><strong>Digital Microscopy</strong><span>Leica DMV 6A for surface inspection, defect tracking, and quick visual comparison of fabricated samples.</span></figcaption>
-          </figure>
-          <figure class="photo-item" id="transistor-bench">
-            <img src="assets/images/facility-transistor-suite.jpg" alt="Transistor Measurement Suite" loading="lazy" decoding="async">
-            <figcaption><strong>Transistor Measurement Suite</strong><span>Keithley 2612B-based setup for transfer curves, output curves, and repeatable electrical testing of devices.</span><a href="research.html#ion-based-transistors">Ion-based transistor research</a></figcaption>
           </figure>
           <figure class="photo-item">
             <img src="assets/images/facility-ultrasonic-homogenizer.jpg" alt="Ultrasonic Homogenizer" loading="lazy" decoding="async">
@@ -93,10 +101,15 @@
         </div>
       </section>
 
-      <section class="section card" id="instrument-list">
+      <section class="section" id="instrument-list">
         <div class="section-heading">
           <h2 class="section-title">Full list of instruments</h2>
         </div>
+        <form class="archive-search" data-archive-search hidden role="search" aria-label="Search instruments">
+          <label for="instrumentQuery">Search instruments</label>
+          <input id="instrumentQuery" type="search" placeholder="Instrument, manufacturer, or model" autocomplete="off" aria-controls="instrumentsTableBody">
+          <p aria-live="polite" data-search-status></p>
+        </form>
         <div class="table-wrap" role="region" aria-label="Instrument list" tabindex="0">
           <table class="data-table">
             <thead>

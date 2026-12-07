@@ -19,11 +19,12 @@
   ],
   "combined_course": [
     {
-      "name": "Jihyun Yu",
+      "name": "Jihyeon You",
       "role": "Integrated PhD Program",
       "description": "Researching liquid-metal-based composites.",
       "photo": "assets/images/team-jihyun-yu.jpeg",
-      "alt": "Jihyun Yu"
+      "alt": "Jihyeon You",
+      "responsibility": "Lab Manager"
     },
     {
       "name": "In Ja Park",

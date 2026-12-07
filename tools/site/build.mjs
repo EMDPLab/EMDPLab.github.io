@@ -9,7 +9,7 @@ import { analyticsOptions } from './analytics.mjs';
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const sourceDir = path.join(rootDir, 'site/pages');
 const styleDir = path.join(rootDir, 'site/styles');
-const styleSources = ['base.css', 'components.css', 'home.css', 'study.css'];
+const styleSources = ['base.css', 'components.css', 'home.css', 'study.css', 'interior.css'];
 
 const securityOrigins = Object.freeze({
   fonts: 'https://fonts.googleapis.com',
@@ -44,12 +44,14 @@ export const pageDefinitions = [
     route: 'research-facility.html',
     page: 'facility',
     title: 'EMDP Lab | Facility',
+    scripts: ['assets/js/archive-search.js'],
     description: 'Explore fabrication, imaging, electrical testing, and materials-processing instruments at EMDP Lab.'
   },
   {
     route: 'projects.html',
     page: 'projects',
     title: 'EMDP Lab | Output',
+    scripts: ['assets/js/archive-search.js'],
     description: 'Selected publications and the complete research output archive from EMDP Lab.'
   },
   {
