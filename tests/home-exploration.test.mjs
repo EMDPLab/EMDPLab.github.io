@@ -73,7 +73,7 @@ async function exerciseSite() {
       check(page.querySelectorAll('.interior-jumps a').length === 3, 'Missing page shortcuts: ' + route);
       if (route === 'team.html') {
         const badge = page.querySelector('.member-name:has(.member-duty)');
-        check(badge?.querySelector('h4').textContent === 'Jihyeon You' &&
+        check(badge?.querySelector('h4').textContent === 'Jihyeon Yoo' &&
           badge.querySelector('.member-duty').textContent === 'Lab Manager', 'Incorrect manager label');
       }
       if (width === 390 && ['research-facility.html', 'projects.html'].includes(route)) {
